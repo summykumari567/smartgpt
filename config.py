@@ -1,0 +1,2 @@
+APP_NAME = "SmartGPT"
+VERSION = "1.0"
